@@ -1,0 +1,16 @@
+import yaml
+
+def load_config(path="config.yaml"):
+    with open(path, "r") as f:
+        return yaml.safe_load(f)
+
+#usage
+config = load_config()
+region = config["region"]
+threshold = config["threshold_days"]
+report_format = config["report_format"]
+
+print(f"Region: {region}")
+print(f"Report format: {report_format}")
+print(f"Threshold days: {threshold}")
+
